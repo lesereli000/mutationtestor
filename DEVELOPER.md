@@ -685,6 +685,6 @@ java -jar tool.jar samples/MavenProject configs/samples/java-operators.config
 - [`docs/setup-guide/MutationTester-Setup-Guide.md`](docs/setup-guide/MutationTester-Setup-Guide.md) — Chocolatey, demo-env, Docker, config fields
 - [`docs/ci/README.md`](docs/ci/README.md) — GitHub Actions workflow for other projects
 - [`SAFETY.md`](SAFETY.md) — safety labels, prompts, CI skip policy, optional approved Responses API review
-- [`docs/operators/racket.md`](docs/operators/racket.md) — Racket notes (built-in enum names there are deprecated)
+- [`docs/operators/racket.md`](docs/operators/racket.md) — Racket guide: running on a Racket project, which specs work, and how patterns map to Racket forms
 - [`docs/added-placeholders.md`](docs/added-placeholders.md) / [`docs/added-constructs.md`](docs/added-constructs.md) — what the spec-coverage work added
 - [`specs/`](specs/), [`configs/`](configs/), [`samples/`](samples/), [`external/`](external/)
